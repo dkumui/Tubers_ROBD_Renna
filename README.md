@@ -410,17 +410,3 @@ Hasil pengujian menunjukkan bahwa sistem mampu menjalankan tiga jenis query utam
 | Destina Bekti Setyaningsih | 2311110018 |
 | Diah Intan Nuraini | 2311110046 |
 | Renna Novaria W | 2311110047 |
-
-## Catatan Keamanan
-
-File berikut tidak boleh diunggah ke GitHub:
-
-```text
-.env
-venv/
-data/raw/
-data/processed/
-__pycache__/
-```
-
-Alasannya, file `.env` berisi API key Pinecone, folder `venv` berisi environment lokal, dan folder dataset berukuran besar.
